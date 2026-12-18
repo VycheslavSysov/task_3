@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "--doctest-modules"
+
+[tool.coverage.run]
+source = ["."]
+branch = true
+omit = ["tests/*", ".venv/*"]
+
+[tool.coverage.report]
+show_missing = true
